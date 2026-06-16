@@ -1,28 +1,29 @@
-<!DOCTYPE html>
-<html lang="vi">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Đặt Lịch Khám Bệnh Online</title>
-    <!-- Kết nối đến file CSS sẽ tạo ở bước sau -->
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-    <!-- Thanh menu đầu trang -->
-    <div class="navbar">
-        <div class="logo">🏥 MEDCARE ONLINE</div>
-        <div class="menu">
-            <a href="#">Trang Chủ</a>
-            <a href="#">Danh Sách Bác Sĩ</a>
-            <a href="#">Lịch Hẹn</a>
+  <!-- 3. Khối Chuyên Khoa Nổi Bật -->
+    <div class="section" id="chuyen-khoa">
+        <h2 class="section-title">Chuyên Khoa Hàng Đầu</h2>
+        <div class="grid-container">
+            <div class="card-khoa">
+                <div class="icon-khoa">🫁</div>
+                <h3>Nội Tổng Quát</h3>
+                <p>Khám và điều trị các bệnh lý nội khoa người lớn.</p>
+            </div>
+            <div class="card-khoa">
+                <div class="icon-khoa">🧸</div>
+                <h3>Nhi Khoa</h3>
+                <p>Chăm sóc và điều trị sức khỏe toàn diện cho trẻ em.</p>
+            </div>
+            <div class="card-khoa">
+                <div class="icon-khoa">👂</div>
+                <h3>Tai Mũi Họng</h3>
+                <p>Khám chữa các bệnh lý về tai, mũi và họng cấp mãn tính.</p>
+            </div>
         </div>
     </div>
 
-    <!-- Khung bọc Form đặt lịch chính -->
-    <div class="container">
+    <!-- 4. Khối Form Đặt Lịch Khám của Ông -->
+    <div class="container" id="dat-lich">
         <div class="form-box">
-            <h2>Thông Tin Đặt Lịch Khám</h2>
+            <h2>Đăng Ký Đặt Lịch Khám</h2>
             <p>Vui lòng điền đầy đủ thông tin để hẹn lịch với bác sĩ</p>
             
             <form>
@@ -43,7 +44,6 @@
                         <option>Nội tổng quát</option>
                         <option>Nhi khoa</option>
                         <option>Tai Mũi Họng</option>
-                        <option>Răng Hàm Mặt</option>
                     </select>
                 </div>
 
@@ -56,6 +56,3 @@
             </form>
         </div>
     </div>
-
-</body>
-</html>
